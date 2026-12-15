@@ -1,0 +1,20 @@
+Literature-Informed Prompt Design:
+Following the preliminary observation of prompt-dependent classification preferences, four prompting strategies were developed to investigate the influence of instructional design on scientific visual reasoning.
+
+The experimental prompts were adapted from three categories of prompt engineering inspired by Ismithdeen, Khattak and Khan, EMNLP 2025:
+
+Structured formatting: Sequential instructions intended to encourage systematic interpretation of the scientific diagram.
+Focus on image analysis: Explicit instructions prioritising visual evidence over unsupported assumptions.
+Bias awareness: Instructions encouraging the model to critically evaluate potential classification biases and avoid reliance on preconceived expectations.
+A baseline prompt without additional instructions was included as a control.
+
+The scientific question, classification options, option ordering and required response format were held constant across all four prompting strategies. This was intended to reduce confounding effects associated with differences in question formulation and answer presentation.
+
+The original bias-awareness template was adapted from its emphasis on social stereotypes to address classification biases relevant to scientific image interpretation.
+
+The experiment investigates whether different instructional strategies influence classification accuracy, prediction distributions and instruction-following performance.
+
+Limitations
+The prompts differ in length, vocabulary, formatting and instructional complexity. Consequently, observed differences cannot be attributed exclusively to the intended prompting strategy.
+
+Further experiments involving semantically equivalent paraphrases and counterbalanced answer ordering would be required to establish the robustness of any observed classification preferences.
