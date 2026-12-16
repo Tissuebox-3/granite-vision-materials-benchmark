@@ -115,5 +115,6 @@ Python · NumPy · pandas · Matplotlib · PyTorch · Hugging Face Transformers 
 
 - IBM Granite Vision 3.2 2B: https://huggingface.co/ibm-granite/granite-vision-3.2-2b
 - Hugging Face Transformers: https://huggingface.co/docs/transformers
+- Ismithdeen, M. I., Khattak, M. U., & Khan, S. (2025). Promptception: How sensitive are large multimodal models to prompts? In Findings of the Association for     Computational Linguistics: EMNLP 2025 (pp. 23950–23985). Association for Computational Linguistics. https://doi.org/10.18653/v1/2025.findings-emnlp.1302
 
 The model implementation was adapted from IBM's official documentation. AI-assisted coding was used during development and debugging.
