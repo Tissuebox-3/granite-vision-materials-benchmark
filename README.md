@@ -70,6 +70,20 @@ Text-only assessments additionally revealed misconceptions including:
 - Incorrect definitions of indirect band gaps.
 - Failure to recognise overlapping electronic bands.
 
+### Classification Accuracy
+
+![Classification accuracy](Figures/classification_accuracy.png)
+
+*Figure 1. Classification accuracy across six experimental conditions. All conditions achieved 33.3% accuracy, equivalent to the expected accuracy of uniform random guessing on a balanced three-class dataset.*
+
+### Classification Preference
+
+![Classification preference](Figures/classification_preference.png)
+
+*Figure 2. Distribution of ground-truth classifications and model predictions across 33 evaluations of three distinct pilot images. Granite consistently predicted direct band gaps despite the balanced ground-truth distribution.*
+
+The observed classification preference persisted across different prompting strategies, answer-order permutations and knowledge-grounded prompting. These results suggest that the preference cannot be explained solely by answer-position bias.
+
 ## Discussion
 
 The results provide preliminary evidence of a classification-specific preference that cannot be explained solely by answer-position bias.
