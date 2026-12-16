@@ -1,0 +1,55 @@
+image,method,prompt,correct_answer,model_response,prediction,correct,runtime_seconds
+band_001.png,knowledge_grounded,"Use the following scientific definitions:
+
+A direct band gap occurs when the conduction band minimum is higher in energy than the valence band maximum, and both extrema occur at the same wavevector k.
+
+An indirect band gap occurs when the conduction band minimum is higher in energy than the valence band maximum, but the extrema occur at different wavevectors k.
+
+Band overlap occurs when the conduction band minimum is lower in energy than the valence band maximum.
+
+Energy and wavevector are different physical quantities. Energy is represented on the vertical axis and wavevector on the horizontal axis.
+
+**Question:** How should the electronic band structure shown in the image be classified?
+
+**Options:**
+Direct
+Indirect
+Overlap
+
+**Response:** Return exactly one word: Direct, Indirect or Overlap. Do not include an explanation.",direct,Direct,direct,True,2.192243125999994
+band_002.png,knowledge_grounded,"Use the following scientific definitions:
+
+A direct band gap occurs when the conduction band minimum is higher in energy than the valence band maximum, and both extrema occur at the same wavevector k.
+
+An indirect band gap occurs when the conduction band minimum is higher in energy than the valence band maximum, but the extrema occur at different wavevectors k.
+
+Band overlap occurs when the conduction band minimum is lower in energy than the valence band maximum.
+
+Energy and wavevector are different physical quantities. Energy is represented on the vertical axis and wavevector on the horizontal axis.
+
+**Question:** How should the electronic band structure shown in the image be classified?
+
+**Options:**
+Direct
+Indirect
+Overlap
+
+**Response:** Return exactly one word: Direct, Indirect or Overlap. Do not include an explanation.",indirect,Direct,direct,False,2.0659195719999843
+band_003.png,knowledge_grounded,"Use the following scientific definitions:
+
+A direct band gap occurs when the conduction band minimum is higher in energy than the valence band maximum, and both extrema occur at the same wavevector k.
+
+An indirect band gap occurs when the conduction band minimum is higher in energy than the valence band maximum, but the extrema occur at different wavevectors k.
+
+Band overlap occurs when the conduction band minimum is lower in energy than the valence band maximum.
+
+Energy and wavevector are different physical quantities. Energy is represented on the vertical axis and wavevector on the horizontal axis.
+
+**Question:** How should the electronic band structure shown in the image be classified?
+
+**Options:**
+Direct
+Indirect
+Overlap
+
+**Response:** Return exactly one word: Direct, Indirect or Overlap. Do not include an explanation.",overlap,Direct,direct,False,2.080645408999999

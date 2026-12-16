@@ -1,0 +1,13 @@
+image,method,correct_answer,model_response,prediction,correct,runtime_seconds
+band_001.png,baseline,direct,Direct,direct,True,1.8875162601470947
+band_001.png,structured_formatting,direct,Direct,direct,True,1.8286590576171875
+band_001.png,image_analysis,direct,Direct,direct,True,1.8551650047302246
+band_001.png,bias_awareness,direct,Direct,direct,True,1.888747215270996
+band_002.png,baseline,indirect,Direct,direct,False,1.8787059783935547
+band_002.png,structured_formatting,indirect,Direct,direct,False,1.907546043395996
+band_002.png,image_analysis,indirect,Direct,direct,False,1.8788158893585205
+band_002.png,bias_awareness,indirect,Direct,direct,False,1.8908874988555908
+band_003.png,baseline,overlap,Direct,direct,False,1.8773071765899658
+band_003.png,structured_formatting,overlap,Direct,direct,False,1.905740737915039
+band_003.png,image_analysis,overlap,Direct,direct,False,1.9191381931304932
+band_003.png,bias_awareness,overlap,Direct,direct,False,1.964195966720581

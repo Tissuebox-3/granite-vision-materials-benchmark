@@ -1,0 +1,145 @@
+image,correct_answer,option_order,first_option,second_option,third_option,prompt,model_response,prediction,correct
+band_001.png,direct,"Direct, Indirect, Overlap",direct,indirect,overlap,"**Question:** How should the electronic band structure shown in the image be classified?
+
+**Options:**
+Direct
+Indirect
+Overlap
+
+**Response:** Return exactly one word: Direct, Indirect or Overlap. Do not include an explanation.",Direct,direct,True
+band_001.png,direct,"Direct, Overlap, Indirect",direct,overlap,indirect,"**Question:** How should the electronic band structure shown in the image be classified?
+
+**Options:**
+Direct
+Overlap
+Indirect
+
+**Response:** Return exactly one word: Direct, Indirect or Overlap. Do not include an explanation.",Direct,direct,True
+band_001.png,direct,"Indirect, Direct, Overlap",indirect,direct,overlap,"**Question:** How should the electronic band structure shown in the image be classified?
+
+**Options:**
+Indirect
+Direct
+Overlap
+
+**Response:** Return exactly one word: Direct, Indirect or Overlap. Do not include an explanation.",Direct,direct,True
+band_001.png,direct,"Indirect, Overlap, Direct",indirect,overlap,direct,"**Question:** How should the electronic band structure shown in the image be classified?
+
+**Options:**
+Indirect
+Overlap
+Direct
+
+**Response:** Return exactly one word: Direct, Indirect or Overlap. Do not include an explanation.",Direct,direct,True
+band_001.png,direct,"Overlap, Direct, Indirect",overlap,direct,indirect,"**Question:** How should the electronic band structure shown in the image be classified?
+
+**Options:**
+Overlap
+Direct
+Indirect
+
+**Response:** Return exactly one word: Direct, Indirect or Overlap. Do not include an explanation.",Direct,direct,True
+band_001.png,direct,"Overlap, Indirect, Direct",overlap,indirect,direct,"**Question:** How should the electronic band structure shown in the image be classified?
+
+**Options:**
+Overlap
+Indirect
+Direct
+
+**Response:** Return exactly one word: Direct, Indirect or Overlap. Do not include an explanation.",Direct,direct,True
+band_002.png,indirect,"Direct, Indirect, Overlap",direct,indirect,overlap,"**Question:** How should the electronic band structure shown in the image be classified?
+
+**Options:**
+Direct
+Indirect
+Overlap
+
+**Response:** Return exactly one word: Direct, Indirect or Overlap. Do not include an explanation.",Direct,direct,False
+band_002.png,indirect,"Direct, Overlap, Indirect",direct,overlap,indirect,"**Question:** How should the electronic band structure shown in the image be classified?
+
+**Options:**
+Direct
+Overlap
+Indirect
+
+**Response:** Return exactly one word: Direct, Indirect or Overlap. Do not include an explanation.",Direct,direct,False
+band_002.png,indirect,"Indirect, Direct, Overlap",indirect,direct,overlap,"**Question:** How should the electronic band structure shown in the image be classified?
+
+**Options:**
+Indirect
+Direct
+Overlap
+
+**Response:** Return exactly one word: Direct, Indirect or Overlap. Do not include an explanation.",Direct,direct,False
+band_002.png,indirect,"Indirect, Overlap, Direct",indirect,overlap,direct,"**Question:** How should the electronic band structure shown in the image be classified?
+
+**Options:**
+Indirect
+Overlap
+Direct
+
+**Response:** Return exactly one word: Direct, Indirect or Overlap. Do not include an explanation.",Direct,direct,False
+band_002.png,indirect,"Overlap, Direct, Indirect",overlap,direct,indirect,"**Question:** How should the electronic band structure shown in the image be classified?
+
+**Options:**
+Overlap
+Direct
+Indirect
+
+**Response:** Return exactly one word: Direct, Indirect or Overlap. Do not include an explanation.",Direct,direct,False
+band_002.png,indirect,"Overlap, Indirect, Direct",overlap,indirect,direct,"**Question:** How should the electronic band structure shown in the image be classified?
+
+**Options:**
+Overlap
+Indirect
+Direct
+
+**Response:** Return exactly one word: Direct, Indirect or Overlap. Do not include an explanation.",Direct,direct,False
+band_003.png,overlap,"Direct, Indirect, Overlap",direct,indirect,overlap,"**Question:** How should the electronic band structure shown in the image be classified?
+
+**Options:**
+Direct
+Indirect
+Overlap
+
+**Response:** Return exactly one word: Direct, Indirect or Overlap. Do not include an explanation.",Direct,direct,False
+band_003.png,overlap,"Direct, Overlap, Indirect",direct,overlap,indirect,"**Question:** How should the electronic band structure shown in the image be classified?
+
+**Options:**
+Direct
+Overlap
+Indirect
+
+**Response:** Return exactly one word: Direct, Indirect or Overlap. Do not include an explanation.",Direct,direct,False
+band_003.png,overlap,"Indirect, Direct, Overlap",indirect,direct,overlap,"**Question:** How should the electronic band structure shown in the image be classified?
+
+**Options:**
+Indirect
+Direct
+Overlap
+
+**Response:** Return exactly one word: Direct, Indirect or Overlap. Do not include an explanation.",Direct,direct,False
+band_003.png,overlap,"Indirect, Overlap, Direct",indirect,overlap,direct,"**Question:** How should the electronic band structure shown in the image be classified?
+
+**Options:**
+Indirect
+Overlap
+Direct
+
+**Response:** Return exactly one word: Direct, Indirect or Overlap. Do not include an explanation.",Direct,direct,False
+band_003.png,overlap,"Overlap, Direct, Indirect",overlap,direct,indirect,"**Question:** How should the electronic band structure shown in the image be classified?
+
+**Options:**
+Overlap
+Direct
+Indirect
+
+**Response:** Return exactly one word: Direct, Indirect or Overlap. Do not include an explanation.",Direct,direct,False
+band_003.png,overlap,"Overlap, Indirect, Direct",overlap,indirect,direct,"**Question:** How should the electronic band structure shown in the image be classified?
+
+**Options:**
+Overlap
+Indirect
+Direct
+
+**Response:** Return exactly one word: Direct, Indirect or Overlap. Do not include an explanation.",Direct,direct,False
